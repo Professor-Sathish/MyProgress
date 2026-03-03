@@ -1,6 +1,6 @@
 # [**SATHISH RAMANUJAM**](https://github.com/Professor-Sathish)
 
-[**AY 2025-2026 \- Record**](https://docs.google.com/document/d/1JL4ALSFqj92hMzhA0lmIgCOonIHVXZ31qqGjeiATbjQ/edit?usp=sharing)![pet\_resume.jpg][image1]
+[**AY 2025-2026 \- Record**](https://docs.google.com/document/d/1JL4ALSFqj92hMzhA0lmIgCOonIHVXZ31qqGjeiATbjQ/edit?usp=sharing)
 
 **https://professor-sathish.github.io/**
 
